@@ -13,12 +13,7 @@ app.use(cors({
 app.use(express.json());
 
 // Database connection
-const db = mysql.createConnection({
-  host: 'localhost',
-  user: 'root',
-  password: 'root', // Change this to your MySQL password
-  database: 'badminton_booking'
-});
+const db = require('./db');
 
 db.connect((err) => {
   if (err) {
